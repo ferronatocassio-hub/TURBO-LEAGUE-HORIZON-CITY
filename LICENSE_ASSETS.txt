@@ -1,0 +1,3 @@
+Este pacote contém código e documentação de protótipo criados para este projeto.
+Não há modelos, texturas, sons ou marcas de terceiros incluídos. Assets adicionais devem ter
+licença compatível com distribuição comercial e ser documentados antes de integrar ao jogo.

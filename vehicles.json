@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "status": "example_data_not_connected_to_inventory",
+  "vehicles": [
+    {
+      "id": "tlh_rally_01",
+      "name": "Serra R1",
+      "class": "Rally",
+      "unlock_level": 1,
+      "stats": {
+        "power": 1.0,
+        "grip": 1.1,
+        "boost": 1.0
+      }
+    },
+    {
+      "id": "tlh_sport_02",
+      "name": "Cerrado GT",
+      "class": "Sport",
+      "unlock_level": 4,
+      "stats": {
+        "power": 1.2,
+        "grip": 1.0,
+        "boost": 1.0
+      }
+    },
+    {
+      "id": "tlh_offroad_03",
+      "name": "Pantanal X",
+      "class": "Off-road",
+      "unlock_level": 7,
+      "stats": {
+        "power": 1.05,
+        "grip": 1.2,
+        "boost": 0.9
+      }
+    },
+    {
+      "id": "tlh_hyper_04",
+      "name": "Horizonte XR",
+      "class": "Hyper",
+      "unlock_level": 15,
+      "stats": {
+        "power": 1.35,
+        "grip": 1.05,
+        "boost": 1.25
+      }
+    }
+  ]
+}
